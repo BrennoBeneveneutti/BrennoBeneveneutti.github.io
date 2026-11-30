@@ -139,12 +139,15 @@ span {
 }
 
 .btn-inicio {
-    padding: 14px 36px;
+    min-width: 210px;
+    padding: 16px 40px;
+    font-size: 19px;
     font-weight: bold;
     color: white;
     background-color: var(--cor-primaria);
     border-radius: 8px;
     text-decoration: none;
+    text-align: center;
     transition: var(--transicao);
 }
 
@@ -152,11 +155,6 @@ span {
     background-color: white;
     color: var(--cor-primaria);
     transform: translateY(-5px);
-}
-
-.btn-inicio.btn-secundario {
-    background-color: transparent;
-    border: 2px solid white;
 }
 
 .container2 {
@@ -235,8 +233,7 @@ h2.equipe {
     transform: translateY(-10px);
 }
 
-.card-projeto img,
-.video-placeholder {
+.card-projeto img {
     width: 100%;
     height: 200px;
     object-fit: cover;
