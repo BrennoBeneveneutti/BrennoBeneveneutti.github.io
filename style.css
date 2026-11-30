@@ -132,12 +132,14 @@ span {
 .botoes-grupo {
     display: flex;
     justify-content: center;
+    align-items: center;
     gap: 20px;
     margin-top: 30px;
+    width: 100%;
 }
 
 .btn-inicio {
-    padding: 12px 30px;
+    padding: 14px 36px;
     font-weight: bold;
     color: white;
     background-color: var(--cor-primaria);
